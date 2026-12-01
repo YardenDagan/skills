@@ -8,7 +8,7 @@ You are the **build** stage of a factory run. No human is watching: every decisi
 
 ## 1. Load the run
 
-`$ARGUMENTS` is the path of a JSON run input file. Read it. It holds `run_id`, `ticket_id`, `attempt`, `ticket_path`, `branch`, `base`, `verify_command`, and `feedback_path` (null on a first attempt).
+`$ARGUMENTS` is the path of a JSON run input file. Read it. It holds `run_id`, `ticket_id`, `attempt`, `ticket_path`, `branch`, `base`, `verify_command`, `feedback_path` (null on a first attempt), and `upstream_skills` (the folder of the upstream skills).
 
 Read the ticket at `ticket_path`. When `feedback_path` is set, read it: it is the failure output of the previous attempt (a failed verify or blocking review findings), and this attempt exists to fix exactly that.
 
@@ -20,7 +20,7 @@ Done when you hold the ticket, its acceptance criteria, any feedback, and a conf
 
 Open this step with two tool calls, before any edit:
 
-1. Read `${CLAUDE_PLUGIN_ROOT}/../skills/engineering/implement/SKILL.md` with the Read tool.
+1. Read `engineering/implement/SKILL.md` inside the run input's `upstream_skills` folder, with the Read tool.
 2. Call the Skill tool with `tdd`.
 
 Then follow the implement skill, test first (red, then green), with these run rules taking precedence:

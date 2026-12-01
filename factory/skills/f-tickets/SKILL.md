@@ -14,7 +14,7 @@ Done when you hold the spec and the target's `verify` commands and `tiers`.
 
 ## 2. Break it into tickets
 
-Read `${CLAUDE_PLUGIN_ROOT}/../skills/engineering/to-tickets/SKILL.md` and follow its steps 1 to 4, with these factory rules taking precedence:
+Read `engineering/to-tickets/SKILL.md` inside the `upstream_skills` folder from `intake.json` and follow its steps 1 to 4, with these factory rules taking precedence:
 
 - **One build agent per ticket, alone.** Each ticket is built headless by an agent that sees only that ticket, the repo, and the tickets landed before it. Its description and acceptance criteria are the whole spec it gets.
 - **Criteria a machine can check.** Each acceptance criterion is met by the target's `verify` commands passing, or is visible in the diff.

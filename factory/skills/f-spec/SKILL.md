@@ -14,7 +14,7 @@ Done when you hold the idea and every grilled decision.
 
 ## 2. Write the spec
 
-Read `${CLAUDE_PLUGIN_ROOT}/../skills/engineering/to-spec/SKILL.md` and follow it, with these intake rules taking precedence:
+Read `engineering/to-spec/SKILL.md` inside the `upstream_skills` folder from `intake.json` and follow it, with these intake rules taking precedence:
 
 - **The tracker is the intake folder.** Write the spec to `spec.md` there. There is no issue tracker to publish to and no triage label.
 - **The grill is settled.** The spec records the decisions in `grill.md`; it reopens none of them. A gap the grill missed goes to Yarden as a question.
@@ -24,4 +24,4 @@ Done when `spec.md` is written and Yarden has confirmed the seams.
 
 ## 3. Hand on
 
-Ask Yarden whether to break the spec into tickets now. On yes, Read `${CLAUDE_PLUGIN_ROOT}/skills/f-tickets/SKILL.md` and follow it with the same intake folder.
+Ask Yarden whether to break the spec into tickets now. On yes, Read `f-tickets/SKILL.md` inside the `wrappers` folder from `intake.json` and follow it with the same intake folder.
