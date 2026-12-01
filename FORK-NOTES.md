@@ -9,6 +9,10 @@ upstream never conflicts. Everything below is owned by the fork.
 | `factory/.claude-plugin/plugin.json` | A second plugin, `factory`, holding the wrappers. Upstream's `plugin.json` lists its skills explicitly, so wrappers anywhere under `skills/` would only load by editing that upstream file. |
 | `factory/skills/f-implement/SKILL.md` | Factory build stage: one ticket, headless, through upstream `implement` and `tdd`. |
 | `factory/skills/f-review/SKILL.md` | Factory review stage: read-only, headless, through upstream `code-review`. |
+| `factory/skills/f-grill/SKILL.md` | Factory intake, step 1: interactive, through upstream `grilling`; saves the decisions. |
+| `factory/skills/f-spec/SKILL.md` | Factory intake, step 2: through upstream `to-spec`; the spec goes to the intake folder. |
+| `factory/skills/f-tickets/SKILL.md` | Factory intake, step 3: through upstream `to-tickets`; writes `tickets.json` and submits it to the factory. |
+| `factory/skills/f-retro/SKILL.md` | Factory retrospective: headless, through upstream `retro`; writes candidates, applies none. |
 
 ## Loading
 
@@ -27,4 +31,4 @@ read access to this repo.
 ## Upstream updates
 
 `git fetch upstream`, read the diff, `git merge upstream/main`, run the factory evals, tag
-`factory-YYYY-MM-DD`, and bump `skills_tag` in the home repo's `factory/versions.json`.
+`factory-YYYY-MM-DD` (a second tag on the same day adds `.2`), and bump `skills_tag` in the home repo's `factory/versions.json`.
