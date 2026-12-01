@@ -30,5 +30,6 @@ read access to this repo.
 
 ## Upstream updates
 
-`git fetch upstream`, read the diff, `git merge upstream/main`, run the factory evals, tag
-`factory-YYYY-MM-DD` (a second tag on the same day adds `.2`), and bump `skills_tag` in the home repo's `factory/versions.json`.
+Fetch, read the diff, merge, run the factory evals, tag `factory-YYYY-MM-DD` (`.2` for a second tag that
+day), push, and bump `skills_tag` in the home repo's `factory/versions.json`. The full routine, with the eval
+comparison that decides keep or revert: `docs/factory/upstream-updates.md` in the home repo.
