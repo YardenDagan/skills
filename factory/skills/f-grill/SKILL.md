@@ -15,10 +15,19 @@ Done when you hold the idea and know the target.
 
 Call the Skill tool with `grilling` and run it on the idea. Facts come from the repo, through sub-agents as `grilling` says; decisions are Yarden's.
 
+Also call the Skill tool with `domain-modeling`, and hold the idea against the target's `GLOSSARY.md` (or the glossaries a `GLOSSARY-MAP.md` names) and its ADRs in `docs/adr/`. Every clash is a question in the round it belongs to, with your recommended resolution:
+
+- a term the glossary lists under _Avoid_;
+- a glossary term the idea uses with another meaning, or two meanings for one word;
+- a rule, number or formula that differs from an accepted ADR, which means amending or superseding that ADR;
+- a new concept the glossary lacks a term for.
+
+The intake writes nothing to the repo: where `domain-modeling` says to edit `GLOSSARY.md` or write an ADR, collect the change for `grill.md` instead.
+
 Done when the frontier is empty and Yarden confirms you share an understanding.
 
 ## 3. Save and hand on
 
-Write `grill.md` in the intake folder: every settled decision on its own line, grouped by branch of the design tree, each with its answer and who settled it (Yarden, or your recommendation accepted). End with a `Parked` section listing each question deliberately left open, or "none".
+Write `grill.md` in the intake folder: every settled decision on its own line, grouped by branch of the design tree, each with its answer and who settled it (Yarden, or your recommendation accepted). Then a `Glossary and ADR changes` section: each change on its own line, naming the file (`GLOSSARY.md`, or the ADR by number and title, new ones numbered after the highest in `docs/adr/`), what changes in it, and for a replaced ADR its new status line (`Status: superseded by ADR NNNN`); or "none" when the target has no glossary or ADRs, or nothing clashed. End with a `Parked` section listing each question deliberately left open, or "none".
 
 Ask Yarden whether to write the spec now. On yes, Read `f-spec/SKILL.md` inside the `wrappers` folder from `intake.json` and follow it with the same intake folder.

@@ -18,6 +18,7 @@ Read `engineering/to-tickets/SKILL.md` inside the `upstream_skills` folder from 
 
 - **One build agent per ticket, alone.** Each ticket is built headless by an agent that sees only that ticket, the repo, and the tickets landed before it. Its description and acceptance criteria are the whole spec it gets.
 - **Criteria a machine can check.** Each acceptance criterion is met by the target's `verify` commands passing, or is visible in the diff.
+- **Docs first.** When `grill.md`'s `Glossary and ADR changes` section lists changes, the first ticket applies exactly those, in `GLOSSARY.md` and `docs/adr/` and nowhere else, and every other ticket is blocked by it, so each build agent reads the settled terms. Its criteria: every listed change is in the diff, and the diff touches no other file. With "none", there is no such ticket.
 - **Tier.** Propose the label `foundation` for a ticket that lays down a new system's scaffolding (first structure, build setup, core skeleton); every other ticket gets no tier label. Show each ticket's tier in the breakdown, so Yarden approves it with the rest.
 
 Done when Yarden approves the breakdown, edges and tiers included.
