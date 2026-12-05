@@ -21,7 +21,7 @@ Open this step by calling the Skill tool with `code-review`, and run it as writt
 
 Keep the working tree exactly as you found it: no edits, no commits, no branch changes.
 
-Done when both axes (Standards and Spec) have reported.
+Done when both axes (Standards and Spec) have reported. Their sub-agents run in the background and report one at a time: wait until you hold both reports before step 3. The result can be submitted only once, and a report that arrives after it is lost.
 
 ## 3. Report
 
