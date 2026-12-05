@@ -27,8 +27,10 @@ Done when both axes (Standards and Spec) have reported.
 
 Turn every finding from both axes into one entry in `findings`, with the file and the 1-based line it points at (`0` when it is about a whole file):
 
-- **blocking**: an acceptance criterion missing, partial or wrong; a bug; a hard violation of a documented repo standard.
+- **blocking**: an acceptance criterion missing, partial or wrong; a bug; a hard violation of a documented repo standard; any path, however rare, by which stored data ends up wrong, lost, duplicated or attached to the wrong entity (an overwrite on a shared key, a refresh that can empty a set, an ambiguous match that picks the wrong record). Data damage is blocking even when no criterion names the case: a stored record is trusted later, by people who never see this diff.
 - **minor**: a judgement call, including every baseline smell.
+
+Put data-damage findings first in `findings`, with a message that starts `Data:`, so the gate shows them first.
 
 End with the result object, filled from the run input:
 
