@@ -1,7 +1,0 @@
-{
-  "name": "factory",
-  "version": "0.1.0",
-  "description": "Yarden's software-factory wrappers around mattpocock-skills: one ticket, one stage, one headless run.",
-  "author": { "name": "Yarden Dagan" },
-  "license": "MIT"
-}
